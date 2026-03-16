@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sandra's  Portfolio</title>
+    <meta name="description" content="Portfolio of Sandra TATAH: projects, skills, and contact information." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="assets/st-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="brand" href="#home" aria-label="Sandra TATAH home">ST</a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="#about" data-en="About" data-fr="À propos">About</a></li>
+          <li><a href="#projects" data-en="Projects" data-fr="Projets">Projects</a></li>
+          <li><a href="#skills" data-en="Skills" data-fr="Compétences">Skills</a></li>
+          <li><a href="#certifications" data-en="Certifications" data-fr="Certifications">Certifications</a></li>
+          <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+        </ul>
+        <div class="nav-buttons">
+          <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">EN</button>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓</button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div class="hero-text">
+          <h1 class="title">TATAH <span class="accent">Sandra Fomonyuy</span></h1>
+          <p class="tagline" data-en="Student" data-fr="Étudiante">Student</p>
+          <p data-en="Hello! I'm TATAH Sandra Fomonyuy. I love coding it's my safe space and a way to bring my ideas to life. Aside from my university studies, I'm currently learning new programming languages and exploring the exciting world of AI. Welcome to my portfolio, where I share my projects and passion for technology!" 
+            data-fr="Salut ! Je m'appelle TATAH Sandra Fomonyuy. J'adore coder, c'est mon espace sécurisant et un moyen de donner vie à mes idées. En plus de mes études universitaires, j'apprends actuellement de nouveaux langages de programmation et j'explore le monde passionnant de l'IA. Bienvenue sur mon portfolio, où je partage mes projets et ma passion pour la technologie !">
+            Hello! I'm <strong>TATAH Sandra Fomonyuy</strong>.
+            I love coding it's my safe space and a way to bring my ideas to life. Aside from my university studies,
+            I'm currently learning new programming languages and exploring the exciting world of AI.
+            Welcome to my portfolio, where I share my projects and passion for technology!
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#projects" data-en="View Projects" data-fr="Voir les Projets">View Projects</a>
+            <a class="button small" href="contact.html" data-en="Get in Touch" data-fr="Me contacter">Get in Touch</a>
+            <a href="assets/sandra_tatah.pdf" class="button small" target="_blank" rel="noopener" data-en="View My CV" data-fr="Voir mon CV">View My CV</a>
+
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <h2 data-en="Projects" data-fr="Projets">Projects</h2>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all" data-en="All my projects" data-fr="Tous mes projets">All my projects</button>
+          <button class="filter-btn" data-filter="java" data-en="Java" data-fr="Java">Java</button>
+          <button class="filter-btn" data-filter="html" data-en="HTML" data-fr="HTML">HTML</button>
+          <button class="filter-btn" data-filter="css" data-en="CSS" data-fr="CSS">CSS</button>
+          <button class="filter-btn" data-filter="javascript" data-en="JavaScript" data-fr="JavaScript">JavaScript</button>
+          <button class="filter-btn" data-filter="react" data-en="React" data-fr="React">React</button>
+        </div>
+        <div class="grid">
+          <article class="card project-card" data-tech="html css javascript">
+            <img src="assets/weather_view.png" alt="Weather app " class="project-screenshot">
+            <h3 data-en="Weather" data-fr="Météo">Weather</h3>
+            <p data-en="This was a personal project i developed to practice my JavaScript skills and learn about API integration." data-fr="C'était un projet personnel que j'ai développé pour pratiquer mes compétences en JavaScript et apprendre l'intégration d'API.">This was a personal project i developed to practice my JavaScript skills and learn about API integration.</p>
+            <div class="card-actions">
+              <a href="https://tsandra2.github.io/weather-app/" target="_blank" rel="noopener" data-en="Open Website →" data-fr="Ouvrir le site →">Open Website →</a>
+            </div>
+          </article>
+          <article class="card project-card" data-tech="html css javascript">
+            <img src="assets/daily-planner-view.png" alt="Daily planner" class="project-screenshot">
+            <h3 data-en="Daily Planner" data-fr="Planificateur Quotidien">Daily Planner</h3>
+            <p data-en="This is a simple daily planner application built with HTML, CSS, and JavaScript. I had fun when creating this although it's not perfect.Creating this website helped me improve my css and javascript skills" data-fr="C'est une application simple de planificateur quotidien construite avec HTML, CSS et JavaScript. Je me suis amusée en la créant bien qu'elle ne soit pas parfaite. Créer ce site web m'a aidée à améliorer mes compétences en CSS et JavaScript">
+              This is a simple daily planner application built with HTML, CSS, and JavaScript.
+              I had fun when creating this although it's not perfect.Creating this website helped me improve my css and javascript skills
+            </p>
+            <div class="card-actions">
+              <a href="https://tsandra2.github.io/daily-planner-personal-project-/" target="_blank" rel="noopener" data-en="Open Website →" data-fr="Ouvrir le site →">Open Website →</a>
+            </div>
+          </article>
+        </div>
+        <div class="no-projects" style="display: none;" data-en="No projects yet" data-fr="Aucun projet pour le moment">No projects yet</div>
+      </section>
+
+      <section id="skills" class="section container">
+        <h2 data-en="Skills" data-fr="Compétences">Skills</h2>
+        <ul class="skills">
+          <li data-en="HTML" data-fr="HTML">HTML</li>
+          <li data-en="CSS" data-fr="CSS">CSS</li>
+          <li data-en="JavaScript" data-fr="JavaScript">JavaScript</li>
+          <li data-en="React(learning)" data-fr="React(apprentissage)">React(learning)</li>
+          <li data-en="Python" data-fr="Python">Python</li>
+          <li data-en="Java" data-fr="Java">Java</li>
+          <li data-en="SQL" data-fr="SQL">SQL</li>
+
+
+        </ul>
+      </section>
+
+      <section id="certifications" class="section container">
+        <h2 data-en="My Certifications" data-fr="Mes Certifications">My Certifications</h2>
+        <div class="grid">
+          <article class="card certification-card">
+            <h3 data-en="HTML Certificate" data-fr="Certificat HTML">HTML Certificate</h3>
+            <embed src="assets/certificate_of_completion_html.pdf" width="100%" height="400" type="application/pdf" />
+          </article>
+          <article class="card certification-card">
+            <h3 data-en="CSS Certificate" data-fr="Certificat CSS">CSS Certificate</h3>
+            <embed src="assets/certificate_of_completion_css.pdf" width="100%" height="400" type="application/pdf" />
+          </article>
+          <article class="card certification-card">
+            <h3 data-en="JavaScript Certificate" data-fr="Certificat JavaScript">JavaScript Certificate</h3>
+            <embed src="assets/certificate_of_completion_javascript.pdf" width="100%" height="400" type="application/pdf" />
+          </article>
+          <article class="card certification-card">
+            <h3 data-en="Front End Developer Certificate" data-fr="Certificat Développeur Front End">Front End Developer Certificate</h3>
+            <embed src="assets/certificate_of_completion_front_end_development.pdf" width="100%" height="400" type="application/pdf" />
+          </article>
+          <article class="card certification-card">
+            <h3 data-en="Python Certificate" data-fr="Certificat Python">Python Certificate</h3>
+            <embed src="assets/Coursera certificate python.pdf" width="100%" height="400" type="application/pdf" />
+          </article>
+          <article class="card certification-card">
+            <h3 data-en="AWS (In Progress)" data-fr="AWS (En Cours)">AWS (In Progress)</h3>
+            <p data-en="Certificate in progress" data-fr="Certificat en cours">Certificate in progress</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <h2 data-en="Contact" data-fr="Contact">Contact</h2>
+        <p data-en="Feel free to reach out via email." data-fr="N'hésitez pas à me contacter par email.">Feel free to reach out via email or social links below.</p>
+        <div class="contact-links">
+          <a href="mailto:sandra_tatah@yahoo.com" class="button">Email</a>
+          <a href="https://www.linkedin.com/in/sandra-fomonyuy-tatah-319a64351/" class="button" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/TSandra2/" class="button" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container foot">
+        <span data-en="© 2026 Sandra TATAH all rights reserved" data-fr="© 2026 Sandra TATAH tous droits réservés">© <span id="year"></span> Sandra TATAH all rights reserved</span>
+        <a href="#home" class="back-to-top" data-en="Back to top ↑" data-fr="Retour en haut ↑">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
